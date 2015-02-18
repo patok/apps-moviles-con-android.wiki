@@ -10,7 +10,7 @@ A la hora de desarrollar un proyecto Android qué tipo de desarrollo es aceptabl
 * se puede incluso realizar o presentar mejoras a alguna app existente (cuidado con las licencias!)
 * NO es aceptable presentar como propio código ajeno, eso sería plagio, el alumno debe ser el autor del código
 * es permitido utilizar librerías de terceros
-* NO es aceptable una app construida con herramientas o frameworks multiplataformas (ej. Xamarin, PhoneGap LibGDK), herramientas que generen código nativo Android, apps web HTML5/JS corriendo en el navegador. El código de la app debe ser código Java Android desarrollado por el/los autores utilizando el SDK de Android.
+* NO es aceptable una app construida con herramientas o frameworks multiplataformas (ej. Xamarin, PhoneGap, LibGDK), herramientas que generen código nativo Android, apps web HTML5/JS corriendo en el navegador. El código de la app debe ser código Java Android desarrollado por el/los autores utilizando el SDK de Android.
 
 Sugerencias para nutrirse de ideas
 ----------------------------------
