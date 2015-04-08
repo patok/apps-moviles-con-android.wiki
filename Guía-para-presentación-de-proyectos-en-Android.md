@@ -37,7 +37,7 @@ nota: esta lista no es para nada exhaustiva, con el tiempo se irá ampliando y m
 
 Registro de trabajos 
 --------------------
-A través de un formulario en línea, pedimos que informes si se presenta un trabajo individual o grupal, los datos de los autores, y cuál es el objetivo y alcance del trabajo.
+A través de un formulario en línea, pedimos que informes si se presenta un trabajo individual o grupal, los datos de los autores, y cuál es el objetivo, funcionalidad y alcance del trabajo.
 
 http://goo.gl/forms/SuXJ8vprX6
 
