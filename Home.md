@@ -6,7 +6,7 @@ En este repo encontrarás ejemplos, material de apoyo (diapositivas)  de la mate
 Formulario para registro de trabajos
 ------------------------------------
 
-Ya está disponibles el formulario en línea para que informes si de qué se trata el trabajo que planeas presentar, te pedimos que ingreses los miembros del equipo, email de contacto, nombre de la aplicación y funcionalidad y alcance del trabajo.
+Ya está disponibles el formulario en línea para que informes de qué se trata el trabajo que planeas presentar, te pedimos que ingreses los miembros del equipo, email de contacto, nombre de la aplicación y funcionalidad y alcance del trabajo.
 
 http://goo.gl/forms/SuXJ8vprX6
 
