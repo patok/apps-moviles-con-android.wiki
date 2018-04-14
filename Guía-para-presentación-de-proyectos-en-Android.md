@@ -45,7 +45,7 @@ Para tener en cuenta
 --------------------
 Algunas de las cuestiones a tener en cuenta la hora de arrancar con el desarrollo del trabajo son:
 
-* Versión del API Android: las versiones mas nuevas, ej. v19 KitKat tienen características avanzadas, y están mejor soportadas; funcionan en dispositivos mas nuevos que estén actualizados aunque también se proveen librerías para soportar en versiones anteriores del API. (ver [API levels](http://developer.android.com/guide/topics/manifest/uses-sdk-element.html))
+* Versión del API Android: las versiones mas nuevas, ej. v19 KitKat tienen características avanzadas, y están mejor soportadas; funcionan en dispositivos mas nuevos que estén actualizados aunque también se proveen librerías para soportar en versiones anteriores del API. (ver [API levels](http://developer.android.com/guide/topics/manifest/uses-sdk-element.html) y [Cantidad relativa de dispositivos por versión](https://developer.android.com/about/dashboards/index.html#Platform))
 
 * Licencia del código: si bien no es necesario distribuir el código fuente de tu app será necesario que el docente disponga del mismo para evaluarlo. Recomendamos el uso de alguna licencia del estilo Creative Commons, de código abierto para todo el trabajo. Puede ser de ayuda a la hora de elegir una licencia esta página: [Choose a license](http://choosealicense.com/). Siempre es conveniente tener en cuenta las licencias de software o recursos de terceros (imágenes, etc) para no incurrir en una violación de esas licencias.
 
