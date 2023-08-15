@@ -4,7 +4,7 @@ Estos son los repositorios de los TPs usados en Seminario 2 - AUS - IPS.
 
 Este año usamos [Tetrominos](https://github.com/patok/tetrominos)
 
- - [TP 0](https://github.com/patok/tetrominos/wiki/)
+ - [TP 0](https://github.com/patok/tetrominos/wiki/2023-TP0)
  - [TP 1](https://github.com/patok/tetrominos/wiki/)
  - [TP 2](https://github.com/patok/tetrominos/wiki/)
 
@@ -12,6 +12,6 @@ Este año usamos [Tetrominos](https://github.com/patok/tetrominos)
 
 Durante 2022 usamos [Tetrominos](https://github.com/patok/tetrominos). 
 
- - [TP 0](https://github.com/patok/tetrominos/wiki/TP0)
- - [TP 1](https://github.com/patok/tetrominos/wiki/TP1)
- - [TP 2](https://github.com/patok/tetrominos/wiki/TP2)
+ - [TP 0](https://github.com/patok/tetrominos/wiki/2022-TP0)
+ - [TP 1](https://github.com/patok/tetrominos/wiki/2022-TP1)
+ - [TP 2](https://github.com/patok/tetrominos/wiki/2022-TP2)
