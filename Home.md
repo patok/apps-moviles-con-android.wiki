@@ -3,7 +3,7 @@
 En este repo encontrarás ejemplos, material de apoyo (diapositivas)  de la materia Seminario II: Apps móviles con Android - AUS/IPS.
 
 
-### Referencias:
+## Referencias:
 
 * [Diapositivas de Apps en Android](https://patok.github.io/apps-moviles-con-android/)
 * [Android Developer](https://developer.android.com/intl/es/develop/index.html)
